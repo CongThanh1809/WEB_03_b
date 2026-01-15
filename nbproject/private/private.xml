@@ -3,7 +3,14 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
+            <file>file:/D:/PRJ301/WEB_03_b/web_03_b/web/index.jsp</file>
+            <file>file:/D:/PRJ301/WEB_03_b/web_03_b/src/java/model/UserDTO.java</file>
+            <file>file:/D:/PRJ301/WEB_03_b/web_03_b/web/login.jsp</file>
+            <file>file:/D:/PRJ301/WEB_03_b/web_03_b/src/java/model/UserDAO.java</file>
+            <file>file:/D:/PRJ301/WEB_03_b/web_03_b/web/a.jsp</file>
+            <file>file:/D:/PRJ301/WEB_03_b/web_03_b/src/java/controller/MainController.java</file>
             <file>file:/D:/PRJ301/WEB_03_b/web_03_b/src/java/utils/DbUtils.java</file>
+            <file>file:/D:/PRJ301/WEB_03_b/web_03_b/web/b.jsp</file>
         </group>
     </open-files>
 </project-private>

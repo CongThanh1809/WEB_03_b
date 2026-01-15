@@ -18,7 +18,7 @@
         %>
         <h1>Welcome, <%=u.getFullName()%> </h1>
         <h2>Bang dieu khien</h2>
-        Tinh nang 1 <br/>
+        Tinh nang 1 <br/>   
         Tinh nang 2 <br/>
         Tinh nang 3 <br/>
     </body>

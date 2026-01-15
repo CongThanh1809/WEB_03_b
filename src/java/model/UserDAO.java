@@ -49,7 +49,7 @@ public class UserDAO {
 
     }
 
-    public UserDTO lgoin(String username, String password) {
+    public UserDTO login(String username, String password) {
         UserDTO u = searchByID(username);
         if (u != null && u.getPassword().equals(password)) {
             return u;

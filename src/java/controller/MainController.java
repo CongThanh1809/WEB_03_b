@@ -46,7 +46,7 @@ public class MainController extends HttpServlet {
             
             String url = "";
             UserDAO udao = new UserDAO();
-            UserDTO user = udao.lgoin(txtUsername, txtPassword);
+            UserDTO user = udao.login(txtUsername, txtPassword);
             if(user!= null){
                 url = "a.jsp";
                 request.setAttribute("user",user);
